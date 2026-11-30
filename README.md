@@ -32,7 +32,7 @@ Convert images into modern WebP and AVIF formats directly in your browser.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/awais4212/image_foged.git
 cd image_format_converter
 ```
 
