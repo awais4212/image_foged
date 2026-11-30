@@ -1,6 +1,6 @@
 
 export default function robots() {
-  const baseUrl = "https://image-forged.vercel.app";
+  const baseUrl = "https://image-foged.vercel.app/";
 
   return {
     rules: {

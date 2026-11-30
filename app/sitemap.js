@@ -1,10 +1,10 @@
 
-export default function sitemap() {
-  const baseUrl = "https://image-forged.vercel.app";
+const BASE_URL = "https://image-foged.vercel.app/";
 
+export default function sitemap() {
   return [
     {
-      url: baseUrl,
+      url: BASE_URL,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1.0,
