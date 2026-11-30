@@ -17,12 +17,18 @@ export const metadata = {
   description:
     "Convert JPG, JPEG, PNG, GIF, BMP, TIFF and other images to WebP and AVIF. Free, private, fast, and processed locally in your browser.",
   applicationName: "ImageForge",
+
+  verification: {
+    google: "_kgoEjEBEVtBQxy8f7V2C7P7UB8Ycz3fbog-xvtCs-U",
+  },
+
   authors: [
     {
       name: "Awais",
       url: "https://github.com/awais4212",
     },
   ],
+
   keywords: [
     "Image converter",
     "WebP converter",
@@ -31,6 +37,7 @@ export const metadata = {
     "PNG to AVIF",
     "Free image optimizer",
   ],
+
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
