@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
+# ImageForge ⚡
 
-First, run the development server:
+A free, open-source image converter and optimizer built with Next.js.
+
+Convert images into modern WebP and AVIF formats directly in your browser.
+
+## Features
+
+- WebP and AVIF conversion
+- Batch image processing
+- Adjustable image quality
+- Image previews
+- Before and after file-size comparison
+- Individual image downloads
+- ZIP downloads
+- Browser-based processing
+- Responsive interface
+- Dark and light themes
+- No registration required
+
+## Tech Stack
+
+- Next.js
+- JavaScript
+- Tailwind CSS
+- JSZip
+- HTML Canvas API
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd image_format_converter
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## How It Works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+ImageForge uses browser-native image decoding and encoding APIs.
 
-## Learn More
+Images are processed locally on the user's device. They are not uploaded to an ImageForge server.
 
-To learn more about Next.js, take a look at the following resources:
+## Supported Output Formats
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- WebP
+- AVIF
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Encoding support depends on the user's browser.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License.
